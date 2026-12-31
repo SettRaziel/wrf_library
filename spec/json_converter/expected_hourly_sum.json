@@ -10,6 +10,7 @@
       }
     },
     "start_date": "2020-06-29 12:00:00 UTC",
+    "end_date": "2020-06-29 18:00:00 UTC",
     "grid_point": {
       "grid_point": {
         "x": 222.0,
