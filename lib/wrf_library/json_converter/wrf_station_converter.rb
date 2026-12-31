@@ -14,6 +14,7 @@ module WrfLibrary
       # @return [Hash] the key-value hash for the json output
       def add_additions
           additions = Hash.new()
+          additions[:end_date] = @data.repository.last&.forecast_time
           additions[:grid_point] = generate_grid_data(@data.meta_data.grid_data)
           additions[:grid_coordinates] = 
             generate_grid_coordinates(@data.meta_data.grid_data)
